@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multiple Google Slides Display</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .slides-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+    iframe {
+      max-width: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Multiple Google Slides Presentations</h1>
+
+<div class="slides-container">
+
+  <!-- First Slide -->
+  <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQT7oBbsTK1VHHnUAyt0eUwGu-ccbidMH3NTfx17oZf7oVDNdzgi_Cbxzust9czNqFRZj_-TixfqHWg/pubembed?start=true&loop=true&delayms=5000"
+          width="1440" height="839" allowfullscreen></iframe>
+
+  <!-- Second Slide -->
+  <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQr8ynRWCT1wQm3KvlLVi19sgBOcP_rmB_jAZDyMTqW7gGvG5HXP8aKNUmJgfJCemJVyyL2dL-Gxry8/pubembed?start=true&loop=true&delayms=5000"
+          width="1440" height="839" allowfullscreen></iframe>
+
+</div>
+
+</body>
+</html>
